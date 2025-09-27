@@ -1,0 +1,14 @@
+{
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": "packages/api/handlers/lib/api-stack.ts",
+        "cmd": "sam build --template cdk.out/api.template.yml --parallel"
+      },
+      {
+        "match": "packages/api/handlers/*.ts",
+        "cmd": "sam build --template cdk.out/api.template.yml --parallel"
+      }
+    ]
+  }
+}
