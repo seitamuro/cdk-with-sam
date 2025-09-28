@@ -16,6 +16,9 @@ export class ApiStack extends cdk.Stack {
       runtime: Runtime.NODEJS_20_X,
       handler: "handler",
       timeout: cdk.Duration.seconds(10),
+      bundling: {
+        forceDockerBundling: false,
+      },
     });
 
     const restApi = new apigateway.RestApi(this, "GreetApi", {
