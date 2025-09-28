@@ -15,6 +15,7 @@ export class ApiStack extends cdk.Stack {
       entry: path.join(__dirname, "../handlers/greet.ts"),
       runtime: Runtime.NODEJS_20_X,
       handler: "handler",
+      timeout: cdk.Duration.seconds(10),
     });
 
     const restApi = new apigateway.RestApi(this, "GreetApi", {

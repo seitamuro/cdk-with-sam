@@ -9,7 +9,7 @@
     "watch": "tsc -w",
     "test": "jest",
     "cdk": "cdk",
-    "dev:api-server": "bun run cdk:synth:api && bun run sam:build && bun run sam:start-api",
+    "dev:api-server": "nodemon --config nodemon.json",
     "cdk:synth:api": "cdk synth > cdk.out/api.template.yml",
     "sam:build": "sam build --template cdk.out/api.template.yml --parallel",
     "sam:start-api": "sam local start-api --template cdk.out/api.template.yml --port 5000 --log-file /tmp/sam.log"
@@ -20,6 +20,7 @@
     "@types/node": "^24.5.2",
     "aws-cdk": "2.175.1",
     "jest": "^29.7.0",
+    "nodemon": "^3.1.10",
     "ts-jest": "^29.2.5",
     "ts-node": "^10.9.2",
     "typescript": "~5.6.3"

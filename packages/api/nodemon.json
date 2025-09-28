@@ -1,0 +1,5 @@
+{
+  "watch": ["handlers"],
+  "ext": "ts",
+  "exec": "bun run cdk:synth:api && bun run sam:build && bun run sam:start-api"
+}

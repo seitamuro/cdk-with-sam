@@ -1,6 +1,10 @@
 export const handler = async () => {
-  return {
+  const response = {
     statusCode: 200,
-    body: JSON.stringify({ message: "Hello, I'm fine thank you." }),
+    body: JSON.stringify({ message: "Hello, how are you?" }),
   };
+
+  console.log(response);
+
+  return response;
 };
